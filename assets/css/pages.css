@@ -1270,5 +1270,5 @@ body.popup-open { overflow: hidden; }
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: var(--border-radius);
-  box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
