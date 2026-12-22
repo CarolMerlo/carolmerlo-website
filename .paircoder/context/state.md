@@ -216,3 +216,10 @@ bpsai-pair task list
 bpsai-pair task update T3.1 --status in_progress
 bpsai-pair task update T3.1 --status done
 ```
+
+
+## Workshop Website Refresh — December 22, 2026
+
+- **Status:** Review branch prepared, pending approval and merge.
+- **Scope:** New workshops page, homepage workshop preview, site-wide Workshops navigation, updated current professional credentials, book-count references, and sitemap.
+- **Next:** Review GitHub PR, run CI lint checks, verify mobile design, and add confirmed Eventbrite links when available.
