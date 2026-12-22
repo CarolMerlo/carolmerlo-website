@@ -1261,3 +1261,14 @@ body.popup-open { overflow: hidden; }
     align-items: flex-start;
   }
 }
+
+/* Workshop card images: consistent visual rhythm, optimized for mobile. */
+.workshop-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
+}
