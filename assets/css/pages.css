@@ -1254,6 +1254,7 @@ body.popup-open { overflow: hidden; }
   border-radius: var(--border-radius);
   border: 1px solid var(--cream-dark);
 }
+
 @media (max-width: 600px) {
   .resource-download {
     flex-direction: column;
