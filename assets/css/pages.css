@@ -1254,9 +1254,21 @@ body.popup-open { overflow: hidden; }
   border-radius: var(--border-radius);
   border: 1px solid var(--cream-dark);
 }
+
 @media (max-width: 600px) {
   .resource-download {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+/* Workshop card images: consistent visual rhythm, optimized for mobile. */
+.workshop-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
