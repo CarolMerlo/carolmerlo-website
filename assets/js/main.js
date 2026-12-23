@@ -3,6 +3,24 @@
    Handles: mobile nav toggle, dropdown, active nav state
    ============================================================= */
 
+/* GA4 for carolmerlo.com. The existing GTM container currently has no GA4 tag.
+   If GA4 is later configured in GTM, remove this direct loader to avoid duplicate page views. */
+(function () {
+  var measurementId = 'G-PL27Q84J9J';
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () {
+    window.dataLayer.push(arguments);
+  };
+  window.gtag('js', new Date());
+  window.gtag('config', measurementId);
+
+  var googleTag = document.createElement('script');
+  googleTag.async = true;
+  googleTag.src = 'https://www.googletagmanager.com/gtag/js?id=' +
+    encodeURIComponent(measurementId);
+  document.head.appendChild(googleTag);
+}());
+
 document.addEventListener('DOMContentLoaded', function () {
 
   /* Footer copyright year */
