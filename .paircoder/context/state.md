@@ -87,6 +87,9 @@ Sprint 8: Pricing page and coaching page content updates. Updating investment op
 
 ## What Was Just Done
 
+- **2026-12-22 — GA4 activation:** Added the existing measurement ID `G-PL27Q84J9J` to the site-wide JavaScript so all 19 public HTML pages can record Analytics events and page views. Added a Node test to CI to check the tag URL and initialization. Existing Tag Manager container `GTM-55CCPZL` remains unchanged; do not also configure the same GA4 destination there while direct tracking is enabled. Next step: verify realtime data after Netlify deploy.
+
+
 - **T8.2 done** — Business Coaching page book image replaced with portrait version (1800×2700 JPG, compressed to 514 KB). HTML src updated to book-enlightened-entrepreneurship-cover.jpg, width/height set to 1800×2700 for correct aspect ratio hint. CSS already constrains display to 280px wide.
 
 - **T8.1 done** — Pricing page updates: hero text changed from "Live group coaching..." to "Live coaching..."; What's Included list updated to remove "group"; investment grid changed from 2 to 3 columns; Pay in Full button updated to Calendly pay-in-full link; 2-Month Payment Plan button updated to bi-monthly Calendly link; One Hour Coaching Session card added at $150 with 1-hr-coaching Calendly link; all buttons changed from "Apply Now" to "Schedule and Pay Now". CSS grid updated to repeat(3, 1fr) with max-width 1000px.
@@ -223,3 +226,11 @@ bpsai-pair task update T3.1 --status done
 - **Status:** Review branch prepared, pending approval and merge.
 - **Scope:** New workshops page, homepage workshop preview, site-wide Workshops navigation, updated current professional credentials, book-count references, and sitemap.
 - **Next:** Review GitHub PR, run CI lint checks, verify mobile design, and add confirmed Eventbrite links when available.
+
+
+## Google Analytics 4 — December 22, 2026
+
+- **Scope:** Turn on Google Analytics for carolmerlo.com, especially /workshops/, with the existing measurement ID.
+- **Implementation:** Shared `assets/js/main.js` directly loads the GA4 library; no hosting, DNS, or custom-domain changes.
+- **Validation:** `scripts/test-ga4.mjs` and GitHub Actions check tag initialization.
+- **Next:** Confirm the Google Analytics Realtime report records a visit to /workshops/ after Netlify deploys.
